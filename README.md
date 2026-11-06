@@ -94,3 +94,10 @@ assets/forecast_vs_realized.png  held-out VaR-band chart, embedded above
 tests/test_garch.py     shock, decay, clustering, fit-recovery tests
 EVALUATION.md           what counts as "this works" before shipping
 ```
+
+## Credits
+
+- **Idea:** [@quantfinancetogo](https://www.tiktok.com/@quantfinancetogo/video/7703521589966408992), "Quantitative Finance from Scratch, part 39: GARCH" — volatility clustering, the GARCH(1,1) model, and the 4% shock worked example this repo reproduces.
+- **Data:** S&P 500 daily closes from [FRED](https://fred.stlouisfed.org/series/SP500) (Federal Reserve Bank of St. Louis), 2016–2026. Stooq is attempted first by `fit_real_data.py` and falls back to FRED when Stooq blocks the request.
+- **Libraries:** [NumPy](https://numpy.org/), [SciPy](https://scipy.org/) (Gaussian MLE fitting), and [Matplotlib](https://matplotlib.org/) (the 3D, decay, and forecast charts).
+- **Built by:** Isaiah Campusano ([cmpsno](https://github.com/cmpsno)).
